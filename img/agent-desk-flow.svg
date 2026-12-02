@@ -7,13 +7,13 @@
     <text x="270" y="86" font-size="13" fill="#59636e">one task each, own git worktree</text>
     <text x="530" y="60" font-size="15" font-weight="600">Desk (phone first)</text>
     <text x="530" y="86" font-size="13" fill="#59636e">decision cards · drafts to approve</text>
-    <text x="790" y="60" font-size="15" font-weight="600">Goes out</text>
-    <text x="790" y="86" font-size="13" fill="#59636e">only after my OK</text>
+    <text x="806" y="60" font-size="15" font-weight="600">Goes out</text>
+    <text x="806" y="86" font-size="13" fill="#59636e">only after my OK</text>
   </g>
   <g stroke="#1f2328" stroke-width="1.5" fill="none">
-    <path d="M200 70 H250"/><path d="M243 65 L250 70 L243 75"/>
-    <path d="M495 70 H515"/><path d="M508 65 L515 70 L508 75"/>
-    <path d="M755 70 H775"/><path d="M768 65 L775 70 L768 75"/>
+    <path d="M222 70 H246"/><path d="M239 65 L246 70 L239 75"/>
+    <path d="M482 70 H506"/><path d="M499 65 L506 70 L499 75"/>
+    <path d="M762 70 H786"/><path d="M779 65 L786 70 L779 75"/>
   </g>
   <line x1="40" y1="140" x2="920" y2="140" stroke="#d1d9e0"/>
   <g font-size="13" fill="#59636e">

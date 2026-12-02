@@ -11,6 +11,7 @@ The system I use to run three products and an MBA job search with coding agents.
 **How it works.** Coding agents (Claude Code) run in the background, one per task, each in its own git worktree → a phone-first web desk (TypeScript, Bun) where I answer decisions by tap or voice → a Telegram bridge for quick asks → nightly jobs that look for loose ends.
 
 **Numbers** (source: git, 1 Dec 2026)
+
 - 2,961 commits, 7 Nov → 1 Dec 2026. Most are written by agents under my rules; I review and decide.
 - ~52k lines of code (tokei), 93 test files
 
