@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1f2328"/></marker>
+    <marker id="bs" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0969da"/></marker>
+    <marker id="blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0969da"/></marker>
+  </defs>
+  <rect width="960" height="560" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+
+  <text x="24" y="38" font-size="15" font-weight="600" fill="#1f2328">The work loop</text>
+  <text x="140" y="38" font-size="13" fill="#59636e">agents do the work, I keep the decisions</text>
+
+  <g fill="#ffffff" stroke="#d1d9e0">
+    <rect x="24" y="60" width="160" height="88" rx="8"/>
+    <rect x="212" y="60" width="160" height="88" rx="8"/>
+    <rect x="400" y="60" width="160" height="88" rx="8"/>
+    <rect x="588" y="60" width="160" height="88" rx="8"/>
+    <rect x="776" y="60" width="160" height="88" rx="8"/>
+    <rect x="400" y="190" width="160" height="72" rx="8" stroke="#0969da"/>
+  </g>
+  <g font-size="14" font-weight="600" fill="#1f2328">
+    <text x="40" y="88">3 coding plans</text>
+    <text x="228" y="88">One queue</text>
+    <text x="416" y="88">Agents</text>
+    <text x="604" y="88">My phone</text>
+    <text x="792" y="88">Goes out</text>
+    <text x="416" y="216" fill="#0969da">Lessons and rules</text>
+  </g>
+  <g font-size="12" fill="#59636e">
+    <text x="40" y="110">2 Claude + 1 Codex</text>
+    <text x="40" y="128">rotates when one is out</text>
+    <text x="228" y="110">up to 6 agents at once</text>
+    <text x="228" y="128">refuses duplicate work</text>
+    <text x="416" y="110">one task each</text>
+    <text x="416" y="128">in its own git branch</text>
+    <text x="604" y="110">one card per decision</text>
+    <text x="604" y="128">or a draft to approve</text>
+    <text x="792" y="110">only after my OK</text>
+    <text x="792" y="128">releases twice a week</text>
+    <text x="416" y="236">3,791 dated lessons</text>
+    <text x="416" y="252">30 project briefs</text>
+  </g>
+
+  <g stroke="#1f2328" stroke-width="1.5" fill="none">
+    <path d="M186 104 H208" marker-end="url(#ink)"/>
+    <path d="M374 104 H396" marker-end="url(#ink)"/>
+    <path d="M562 104 H584" marker-end="url(#ink)"/>
+    <path d="M750 104 H772" marker-end="url(#ink)"/>
+  </g>
+  <g stroke="#0969da" stroke-width="1.5" fill="none">
+    <path d="M668 150 V226 H564" marker-end="url(#blue)"/>
+    <path d="M480 188 V152" marker-end="url(#blue)"/>
+  </g>
+  <g font-size="12" fill="#0969da">
+    <text x="578" y="248">each answer becomes a lesson</text>
+    <text x="490" y="174">read before every task</text>
+  </g>
+
+  <path d="M24 292 H936" stroke="#d1d9e0"/>
+  <text x="24" y="326" font-size="15" font-weight="600" fill="#1f2328">Loops that improve the system itself</text>
+
+  <g stroke="#0969da" stroke-width="1.6" fill="none">
+    <path d="M48 356 A8 8 0 1 1 40 348" marker-end="url(#bs)"/>
+    <path d="M360 356 A8 8 0 1 1 352 348" marker-end="url(#bs)"/>
+    <path d="M672 356 A8 8 0 1 1 664 348" marker-end="url(#bs)"/>
+  </g>
+  <g font-size="14" font-weight="600" fill="#1f2328">
+    <text x="56" y="362">Nightly self-review</text>
+    <text x="368" y="362">Every break leaves a check</text>
+    <text x="680" y="362">Nothing gets dropped</text>
+  </g>
+  <g font-size="13" fill="#59636e">
+    <text x="28" y="390">Reads the day: where I corrected it,</text>
+    <text x="28" y="410">where I picked another option, what</text>
+    <text x="28" y="430">I edited. Names the cause and makes</text>
+    <text x="28" y="450">the smallest fix that prevents it.</text>
+    <text x="340" y="390">Restore, find the root cause and why</text>
+    <text x="340" y="410">nobody noticed, fix the whole class,</text>
+    <text x="340" y="430">add a detector and an auto-fix, then</text>
+    <text x="340" y="450">test it on the real incident data.</text>
+    <text x="652" y="390">Work I send back is watched. No new</text>
+    <text x="652" y="410">version in 24 h: the agent restarts.</text>
+    <text x="652" y="430">24 h more: it is on my home screen.</text>
+    <text x="652" y="450">This page went through that loop.</text>
+  </g>
+  <g font-size="13" font-weight="600" fill="#0969da">
+    <text x="28" y="478">133 fixes · 93 applied · 29 asked me</text>
+    <text x="340" y="478">10 incidents · 13 health checks</text>
+    <text x="652" y="478">restart once, then ask me</text>
+  </g>
+
+  <path d="M24 500 H936" stroke="#d1d9e0"/>
+  <text x="24" y="532" font-size="12" fill="#818b98">Claude Code + OpenAI Codex agents · desk in TypeScript on Bun · Python watchers on launchd · git worktrees · Telegram · markdown as the database</text>
+</svg>

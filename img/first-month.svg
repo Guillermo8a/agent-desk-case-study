@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="346" viewBox="0 0 600 346" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+  <rect x="0.5" y="0.5" width="599" height="345" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+  <text x="32" y="44" font-size="16" fill="#59636e">Agent desk · first month, 7 Nov – 7 Dec 2026</text>
+  <g font-size="52" font-weight="600" letter-spacing="-1" fill="#1f2328">
+    <text x="32" y="112">680+</text>
+    <text x="320" y="112">4,468</text>
+    <text x="32" y="246">917</text>
+    <text x="320" y="246" fill="#0969da">93</text>
+  </g>
+  <g font-size="18" fill="#1f2328">
+    <text x="32" y="140">agent sessions</text>
+    <text x="320" y="140">commits</text>
+    <text x="32" y="274">cards sent to my phone</text>
+    <text x="320" y="274">fixes it made to itself</text>
+  </g>
+  <g font-size="15" fill="#59636e">
+    <text x="32" y="162">3 coding plans, 1 queue</text>
+    <text x="320" y="162">mostly written by agents</text>
+    <text x="32" y="296">decisions and drafts</text>
+    <text x="320" y="296">from my own corrections</text>
+  </g>
+  <g stroke="#d1d9e0"><path d="M296 70 V300"/><path d="M32 186 H568"/></g>
+  <text x="32" y="328" font-size="12" fill="#818b98">Sources: git log, the desk's job and Codex run logs, IMPROVEMENTS log</text>
+</svg>
